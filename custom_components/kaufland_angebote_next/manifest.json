@@ -1,6 +1,7 @@
 {
   "domain": "kaufland_angebote_next",
   "name": "Kaufland Angebote – nächste Woche",
+  "categories": ["productivity_information.shopping_groceries"],
   "codeowners": ["@LEM-HUB"],
   "config_flow": true,
   "documentation": "https://github.com/LEM-HUB/Kaufland-Angebote-next-week",
