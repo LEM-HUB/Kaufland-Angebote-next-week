@@ -17,7 +17,7 @@ nur die Standardbibliothek.
 ### Über HACS
 
 1. HACS → Integrationen → Drei-Punkte-Menü → **Benutzerdefinierte Repositories**
-2. `https://github.com/LEM-HUB/Kaufland-Angebote-Naechste-Woche` hinzufügen,
+2. `https://github.com/LEM-HUB/Kaufland-Angebote-next-week` hinzufügen,
    Kategorie **Integration**
 3. „Kaufland Angebote – nächste Woche“ installieren und Home Assistant neu starten
 

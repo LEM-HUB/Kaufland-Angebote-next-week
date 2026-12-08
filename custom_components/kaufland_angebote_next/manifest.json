@@ -3,10 +3,10 @@
   "name": "Kaufland Angebote – nächste Woche",
   "codeowners": ["@LEM-HUB"],
   "config_flow": true,
-  "documentation": "https://github.com/LEM-HUB/Kaufland-Angebote-Naechste-Woche",
+  "documentation": "https://github.com/LEM-HUB/Kaufland-Angebote-next-week",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/LEM-HUB/Kaufland-Angebote-Naechste-Woche/issues",
+  "issue_tracker": "https://github.com/LEM-HUB/Kaufland-Angebote-next-week/issues",
   "requirements": [],
-  "version": "1.0.0"
+  "version": "0.8.0"
 }
