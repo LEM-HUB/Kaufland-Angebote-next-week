@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kaufland Angebote (nächste Woche)",
+        "description": "Die Integration liest die Angebote der darauffolgenden Woche von filiale.kaufland.de ein. Es werden keine Zugangsdaten benötigt.",
+        "data": {
+          "name": "Name",
+          "scan_interval": "Aktualisierungsintervall"
+        },
+        "data_description": {
+          "name": "Name des Sensors und des Geräts, z. B. „Kaufland Angebote nächste Woche“.",
+          "scan_interval": "Abrufintervall in Stunden (1–24). Angebote wechseln wöchentlich, neue Aktionen kommen unter der Woche hinzu."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Ein Eintrag mit diesem Namen ist bereits eingerichtet."
+    },
+    "create_entry": {
+      "default": "Kaufland Angebote (nächste Woche) wurde eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kaufland Angebote (nächste Woche) anpassen",
+        "data": {
+          "scan_interval": "Aktualisierungsintervall"
+        },
+        "data_description": {
+          "scan_interval": "Abrufintervall in Stunden (1–24)."
+        }
+      }
+    }
+  }
+}
