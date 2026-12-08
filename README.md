@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LEM-HUB/Kaufland-Angebote-next-week/main/custom_components/kaufland_angebote_next/brand/icon@2x.png" alt="Kaufland Angebote – nächste Woche" width="150">
+</p>
+
 # Kaufland Angebote – nächste Woche für Home Assistant
 
 Inoffizielle Home-Assistant-Integration, die die **Angebote der darauffolgenden
